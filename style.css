@@ -1,0 +1,135 @@
+/* Estilos gerais para um visual moderno e leve */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #aed9ff; /* Azul claro leve */
+    color: #131313;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+    background-color: #95aeff; /* Fundo com imagem */
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 20px;
+}
+
+.header {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 500;
+    color: #0528ee; /* Azul vibrante leve */
+    margin-bottom: 20px;
+}
+
+.conversation-display {
+    background-color: #e0f7fa; /* Fundo azul claro para conversa */
+    border-radius: 15px;
+    padding: 15px;
+    max-height: 400px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.message {
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    max-width: 80%;
+    animation: fadeIn 0.3s ease;
+}
+
+.bot-message {
+    background-color: #b3e5fc; /* Azul suave para mensagens do bot */
+    align-self: flex-start;
+}
+
+.user-message {
+    background-color: #ffffff;
+    border: 1px solid #b3e5fc;
+    align-self: flex-end;
+    text-align: right;
+}
+
+.choices-area {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.choice-button {
+    background-color: #1086bd; /* Azul atraente */
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.choice-button:hover {
+    background-color: #29b6f6;
+    transform: translateY(-2px);
+}
+
+.restart-button {
+    background-color: #1ba8e9;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0;
+    transition: background-color 0.3s ease;
+}
+
+.restart-button:hover {
+    background-color: #4fc3f7;
+}
+
+.message-box {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.message-content {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.message-content button {
+    background-color: #4fc3f7;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
